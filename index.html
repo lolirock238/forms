@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive survey form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <h1>Interactive survey form</h1>
+<form id="Surveyform">
+        <h1>User details</h1>
+        <label for="Name">Name</label> <br >
+        <input type="text" id="name" placeholder="Daniel"> <br>
+        <label for="Email">Email</label>
+      <br>
+        <input type="email" id="email" placeholder="johndoe4@gmail.com">
+        <br>
+<h2>Satisfaction opinion</h2>
+        <label for="Satisfaction">How satisfied are you with our service?</label><br>
+    <select name="Option" id="Satisfaction">
+        <option value="" disabled selected hidden>Select your option</option>
+        <option value="Satisfied">Satisfied</option>
+        <option value="Very satisfied">Very satisfied</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Dissatisfied">Dissatisfied</option>
+        <option value=" Very Dissatisfied"> Very Dissatisfied</option>
+    </select>
+    <br>
+<h2>Recommendation</h2>
+<label for="recommend">Would you recommend us to a friend?</label><br> 
+<input type="radio" id="Recommendation" name="fav_language" value="YES">
+<label for="Yes">YES</label><br>
+<input type="radio" id="Recommendation" name="fav_language" value="No">
+<label for="No">NO</label><br>
+<h2>Comment</h2>
+<label for="Comment">Additional comments:</label>
+<br>
+<textarea id="comments" name=" Additional comments" rows="4" cols="20" placeholder="Comment here!"></textarea>
+<br>
+<input type="submit" id="submitBtn">
+<br>
+<div id="formFeedback"></div>
+
+</form>
+   
+
+</body>
+</html>
+
